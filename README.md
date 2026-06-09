@@ -135,6 +135,18 @@ This prompt can help encourage honest behavior, but it cannot guarantee that eve
 
 Pietro Risi, *Basta allucinazioni / Enough hallucinations*, v1.0.0, CC BY 4.0.
 
+## Offrimi un caffè / Buy me a coffee
+
+Se questo prompt ti è stato utile nel lavoro, puoi supportare il progetto qui:
+
+If this prompt helped you in your work, you can support the project here:
+
+☕ Ko-fi: https://ko-fi.com/pietrorisi
+
+Il supporto è facoltativo, ma molto apprezzato.
+
+Support is optional, but greatly appreciated.
+
 ## Source
 
 Generated from the source DOCX included in the GitHub repository version. The GitHub repository should be treated as the official source, while this Hugging Face repository is a community/AI mirror.
