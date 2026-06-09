@@ -1,0 +1,15 @@
+{
+  "project_title": "Basta allucinazioni / Enough hallucinations",
+  "version": "1.0.0",
+  "generated_date": "2026-06-09",
+  "source_file": "Basta_allucinazioni_con_prefazione(1).docx",
+  "source_sha256": "1df7b46f488243f390ced619ec6481fc71d16342dc658aa8fafa68222fa59b0f",
+  "prompt_translation_count": 71,
+  "preface_translation_count": 40,
+  "primary_languages": [
+    "it",
+    "en"
+  ],
+  "suggested_license": "CC-BY-4.0",
+  "disclaimer": "This prompt can encourage more honest AI behavior, but no prompt can technically guarantee zero hallucinations across all systems."
+}
